@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Actinic Light — Chandra Prakash S · Advertising Photographer, Chennai</title>
+  <meta name="description" content="Actinic Light Photography — advertising, portrait, product and industrial photography by Chandra Prakash S, Chennai, over twenty years behind the camera." />
+  <meta property="og:title" content="Actinic Light — Chandra Prakash S" />
+  <meta property="og:description" content="Advertising, portrait, product and industrial photography. Chennai, India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://joshuakevin612.github.io/actinic-light-v1/img/mari-01.jpg" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='%23e6b25e'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=16" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ LOADER: shutter + light meter ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="shutter">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader__meter">
+      <span class="mono">METERING</span>
+      <span class="loader__count mono">000</span>
+    </div>
+  </div>
+
+  <!-- ============ CURSOR: a six-blade aperture ============ -->
+  <div class="cursor" aria-hidden="true">
+    <svg class="cursor__iris" viewBox="-50 -50 100 100">
+      <defs>
+        <mask id="irisMask" maskUnits="userSpaceOnUse" x="-50" y="-50" width="100" height="100">
+          <circle r="47" fill="#fff" />
+          <polygon class="cursor__hole" fill="#000" />
+          <path class="cursor__blades" fill="none" stroke="#000" stroke-width="2.4" />
+        </mask>
+      </defs>
+      <circle r="47" fill="#ece6da" mask="url(#irisMask)" />
+    </svg>
+    <span class="cursor__label mono"></span>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__logo" data-cursor="Top">Actinic<em>Light</em></a>
+    <nav class="nav__links">
+      <a href="#faces" data-cursor>Faces</a>
+      <a href="#campaigns" data-cursor>Campaigns</a>
+      <a href="#splash" data-cursor>Splash</a>
+      <a href="#morning" data-cursor>Personal</a>
+      <a href="#contact" data-cursor>Contact</a>
+    </nav>
+    <span class="nav__meta mono">Chennai · <span class="js-clock">00:00</span> IST</span>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO: relightable type ============ -->
+    <section class="hero">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <h1 class="sr-only">Actinic Light Photography</h1>
+      <div class="hero__meta">
+        <p class="mono hero__tag">Move the light</p>
+        <p class="hero__by">Chandra Prakash S<br /><span>Advertising photographer, Chennai</span></p>
+      </div>
+      <div class="hero__scroll mono">Scroll to expose <span class="hero__line"></span></div>
+    </section>
+
+    <!-- ============ STATEMENT: word-by-word exposure ============ -->
+    <section class="statement">
+      <p class="statement__eyebrow mono">About</p>
+      <p class="statement__text js-split">
+        A storyteller whose tool is the camera. For over twenty years, Actinic Light has turned brands, faces and objects into pictures that hold their own in the dark.
+      </p>
+    </section>
+
+    <!-- ============ FACES: pinned horizontal strip ============ -->
+    <section class="faces" id="faces">
+      <div class="faces__pin">
+        <div class="faces__head">
+          <p class="mono">Faces</p>
+          <h2 class="display">Lit from <em>the dark</em></h2>
+        </div>
+        <div class="faces__track">
+          <!-- populated by js/main.js from FACES data -->
+        </div>
+        <div class="faces__progress"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ DARKROOM: prints develop under the safelight ============ -->
+    <section class="darkroom" id="campaigns">
+      <div class="darkroom__pin">
+        <div class="darkroom__head">
+          <p class="mono">Campaigns &amp; Product</p>
+          <h2 class="display">Brands, <em>developed</em></h2>
+          <p class="mono darkroom__status"><span class="darkroom__lamp"></span><span class="js-dr-status">Safelight on</span></p>
+        </div>
+        <div class="darkroom__line"></div>
+        <div class="darkroom__prints"><!-- populated from CAMPAIGNS --></div>
+        <div class="darkroom__safelight" aria-hidden="true"></div>
+      </div>
+      <svg class="sr-only" aria-hidden="true"><defs id="devFilters"></defs></svg>
+    </section>
+
+    <!-- ============ STROBE: one flash freezes the splash ============ -->
+    <section class="strobe" id="splash">
+      <div class="strobe__pin">
+        <canvas class="strobe__canvas" aria-hidden="true"></canvas>
+        <div class="strobe__flash" aria-hidden="true"></div>
+        <div class="strobe__hud">
+          <div class="strobe__top">
+            <p class="mono">Splash · B&amp;W Studio Studies</p>
+            <p class="mono strobe__state"><span class="strobe__led"></span><span class="js-strobe-state">Strobe charging</span></p>
+          </div>
+          <p class="strobe__shutter display">1/<span class="js-shutter">30</span></p>
+          <p class="mono strobe__caption js-strobe-cap">At 1/30 s the water is a blur. Scroll to fire the strobe.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VIEWFINDER: dawn through the camera ============ -->
+    <section class="sunrise" id="morning">
+      <div class="sunrise__pin">
+        <div class="vf__frame">
+          <img class="vf__photo" src="img/fishermen-01.jpg" alt="Fishermen pushing their boat into the surf at sunrise, from Fishermen, Boats, and the Morning Ascent" decoding="async" />
+          <div class="vf__night" aria-hidden="true"></div>
+          <div class="vf__blink" aria-hidden="true"></div>
+        </div>
+        <div class="vf" aria-hidden="true">
+          <span class="vf__c vf__c--tl"></span><span class="vf__c vf__c--tr"></span>
+          <span class="vf__c vf__c--bl"></span><span class="vf__c vf__c--br"></span>
+          <div class="vf__thirds"></div>
+          <div class="vf__focus"><span class="mono">AF</span></div>
+          <div class="vf__bar mono">
+            <span>1/<b class="js-vf-shutter">15</b></span>
+            <span>F<b class="js-vf-f">2.8</b></span>
+            <span>ISO <b class="js-vf-iso">3200</b></span>
+            <div class="vf__meter"><span>-2</span><i></i><span>+2</span><b class="vf__needle"></b></div>
+            <canvas class="vf__histo" width="180" height="44"></canvas>
+            <span>[<b class="js-vf-shots">36</b>]</span>
+          </div>
+        </div>
+        <div class="sunrise__copy">
+          <p class="mono">Personal Work</p>
+          <h2 class="display">Fishermen, Boats,<br />and the <em>Morning Ascent</em></h2>
+        </div>
+        <p class="sunrise__caption mono">Fishermen, Boats, and the Morning Ascent</p>
+      </div>
+    </section>
+    <!-- ============ CLIENTS: velocity marquee ============ -->
+    <section class="clients">
+      <div class="section-head">
+        <p class="mono">Trusted by</p>
+      </div>
+      <div class="marquee" data-dir="1"><div class="marquee__inner"></div></div>
+      <div class="marquee" data-dir="-1"><div class="marquee__inner"></div></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <figure class="contact__portrait">
+        <img src="img/prakash.webp" width="800" height="800" alt="Portrait of Chandra Prakash S" loading="lazy" />
+        <figcaption class="mono">Chandra Prakash S · Founder, Actinic Light</figcaption>
+      </figure>
+      <div class="contact__about">
+        <p class="mono">The Photographer</p>
+        <h2 class="contact__title display js-split-chars">Chandra<br /><em>Prakash S</em></h2>
+        <p class="contact__bio">A professional photographer, a storyteller, and his tool is the camera. For over twenty years Actinic Light Photography has turned brands and businesses into visual concepts: advertising campaigns, product and industrial work, fashion, food and portraits of the people who shape Tamil cinema and industry.</p>
+        <dl class="contact__facts mono">
+          <div><dt>Studio</dt><dd>Anna Nagar West, Chennai</dd></div>
+          <div><dt>Fields</dt><dd>Advertising · Portrait · Product · Fashion · Industrial · Food</dd></div>
+          <div><dt>Experience</dt><dd>20+ years</dd></div>
+        </dl>
+      </div>
+      <a class="contact__btn magnetic" href="mailto:prakash.actiniclight@gmail.com" data-cursor>
+        <span>Start a project</span>
+      </a>
+      <div class="contact__info mono">
+        <a href="mailto:prakash.actiniclight@gmail.com" data-cursor>prakash.actiniclight@gmail.com</a>
+        <a href="tel:+919884412346" data-cursor>+91 98844 12346</a>
+        <a href="https://www.behance.net/actiniclight" target="_blank" rel="noopener" data-cursor>Behance ↗</a>
+        <span>R-7/1, N Main Rd, Kailash Colony, Sector A, Anna Nagar West Extension, Chennai 600101</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span class="js-year"></span> Actinic Light Photography</span>
+    <span>All photographs © Chandra Prakash S</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/guards.js?v=9"></script>
+  <script src="js/keylight.js?v=12"></script>
+  <script src="js/main.js?v=15"></script>
+  <script src="js/sections.js?v=17"></script>
+</body>
+</html>
